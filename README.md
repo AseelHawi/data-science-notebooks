@@ -1,6 +1,6 @@
 # Data science notebooks
 
-Three projects from the MIT IDSS Applied Data Science Program (2024). Each notebook opens with the business question and what I found.
+Three projects from the MIT IDSS Data Science and Machine Learning program (2024). Each notebook opens with the business question and ends with what I found and what I'd recommend.
 
 | Notebook | Question | Methods |
 |---|---|---|
